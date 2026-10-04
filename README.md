@@ -56,9 +56,11 @@ playbook every connecting client gets for free.
 
 ## Setup
 
-Requires Node.js 18+ (developed against Node 20; see `.nvmrc`).
+Requires Node.js 18+ (developed against Node 20; see `.nvmrc`). Everything
+below is plain npm — macOS, Linux and Windows all work unchanged.
 
-1. Copy `.env.example` to `.env` and set `GITHUB_TOKEN` to a
+1. Copy `.env.example` to `.env` (`cp .env.example .env`, or `Copy-Item
+   .env.example .env` in PowerShell) and set `GITHUB_TOKEN` to a
    [fine-grained PAT](https://github.com/settings/tokens?type=beta) with
    read-only `Contents`, `Issues`, `Pull requests` and `Actions`, scoped to
    the repos you want reachable.
